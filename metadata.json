@@ -1,0 +1,6 @@
+{
+  "name": "EconHub",
+  "description": "Comprehensive Economics Learning Hub with interactive simulations, 10-level curriculum, personal finance lab, and AI Economics Tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

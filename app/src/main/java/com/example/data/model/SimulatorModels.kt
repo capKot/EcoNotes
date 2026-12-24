@@ -1,0 +1,30 @@
+package com.example.data.model
+
+data class WhatIfScenario(
+  val id: String,
+  val title: String,
+  val category: String,
+  val tagline: String,
+  val startingConditions: String,
+  val variableName: String,
+  val variableUnit: String,
+  val minValue: Float,
+  val maxValue: Float,
+  val defaultValue: Float,
+  val step: Float,
+  val assumptions: List<String>,
+  val economicMechanisms: String,
+  val firstOrderEffects: List<String>,
+  val secondOrderEffects: List<String>,
+  val effectsOnConsumers: String,
+  val effectsOnBusinesses: String,
+  val effectsOnWorkers: String,
+  val effectsOnGovernment: String,
+  val shortTermConsequences: String,
+  val longTermConsequences: String,
+  val alternativeOutcomes: String,
+  val uncertainties: String,
+  val theoriesInvolved: List<String>,
+  val reflectionQuestions: List<String>,
+  val graphType: String = "POLICY_SHIFT"
+)
